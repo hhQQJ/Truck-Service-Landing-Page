@@ -1,0 +1,41 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: poppins, sans-serif;
+}
+
+.container {
+  display: grid;
+  justify-items: center; /* Center the card horizontally */
+  align-items: center; /* Center the card vertically */
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(505px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+.service-card {
+  --service-card-radius: 12px;
+  --service-card-padding: 2.5rem 2rem;
+  --service-card-icon-bg: hsla(220, 38%, 97%, 1); /* A light indigo */
+  --service-card-icon-color: #4338ca; /* A dark indigo */
+
+  background-color: #f9fafb;
+  border-radius: var(--service-card-radius);
+  padding: var(--service-card-padding);
+  text-align: center;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
